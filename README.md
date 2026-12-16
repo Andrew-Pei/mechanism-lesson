@@ -1,3 +1,5 @@
+> 📦 本仓库已统一收纳至总仓 [scitech-courseware](https://github.com/Andrew-Pei/scitech-courseware)，新地址：<https://andrew-pei.github.io/scitech-courseware/mechanism-lesson/>。此仓库仅作历史存档，后续更新请到总仓的 `mechanism-lesson/` 目录。
+
 # 机械与传动
 
 初一科技课互动课件：机械与传动。单文件 HTML，2D Canvas 动画，全部内联，离线可用。
